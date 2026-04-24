@@ -1,0 +1,22 @@
+# ─── Cypress ────────────────────────────────────────────────────────────────
+
+# Dependencies — never commit, installed with npm install
+cypress/node_modules/
+
+# Test artifacts generated at runtime
+cypress/cypress/screenshots/
+cypress/cypress/videos/
+cypress/cypress/downloads/
+
+# ─── General ────────────────────────────────────────────────────────────────
+
+# Environment variable files — may contain secrets
+.env
+.env.local
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor folders
+.idea/
